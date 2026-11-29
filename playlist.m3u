@@ -130,7 +130,8 @@ https://prideeast.thelegitpro.in/newslive/newslive/index.fmp4.m3u8
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="ATN.Sony.YAY.ca" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png" group-title="🧸 Kids",Sony Yay • US
 http://dsmqbfez.pardns.com/live/6CTB9BKG/4Q7Y9DFW/1084806.ts
-
+#EXTINF:-1 tvg-id=" " tvg-logo=" " group-title="🧸 Kids",Minimax • PK
+https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 
 # 📚 KNOWLEDGE
 
