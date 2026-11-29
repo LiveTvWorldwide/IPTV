@@ -77,7 +77,7 @@ http://rockemu.xyz:80/live/70e6efdf99c6/fb1fd44fed/717731.ts
 
 #EXTINF:-1 tvg-id="ZOOM.in" tvg-logo="https://www.zoomtventertainment.com/assets/icons/svg/zoom.png" group-title="🎵 Music",Zoom • IN
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🎵 Music",MTV • IN
+#EXTINF:-1 tvg-id="MTV.in" tvg-logo="https://cdn.freebiesupply.com/images/large/2x/mtv-logo-black-and-white.png"  group-title="🎵 Music",MTV • IN
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="9XM.in" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/9XMHindiMusicTelevisionChannelLogo.jpg" group-title="🎵 Music",9XM • IN
 https://d2o8pibksxtln6.cloudfront.net/live/media/9XM/dash_fta/9XM.mpd
