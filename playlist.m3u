@@ -30,6 +30,8 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://j6nfugukcl.gpcdn.net/tile_3/master.m3u8
 #EXTINF:-1 tvg-id=" " tvg-logo="https://sc.dish.com/shared/images/station-logos/HUMST.png" group-title="🎭 Entertainment",HUM Sitaray World • UK
 https://j6nfugukcl.gpcdn.net/tile_2/master.m3u8
+#EXTINF:-1 tvg-id="AXN.HD.vn" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bffc537d-17b1-465d-ab34-d477223ac142/dcnrfjn-4763cb55-6830-4ec4-b6de-81491c0b160f.png" group-title="🎭 Entertainment",AXN • VN
+http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 #EXTINF:-1 tvg-id="Star.Plus.HD.in" tvg-logo=" " group-title="🎭 Entertainment",Star Plus HD • IN
 http://38.96.178.205/STARPLUS/index.m3u8
 #EXTINF:-1 tvg-id="SET.HD.in" tvg-logo="https://dtil.tmsimg.com/assets/s157589_ld_h15_aa.png"  group-title="🎭 Entertainment",Sony TV • IN
@@ -47,8 +49,6 @@ http://shqip.cc:80/live/W5K3SW7/RN94PGF/1212488.ts
 http://rockemu.xyz:80/live/70e6efdf99c6/fb1fd44fed/1910079.ts
 #EXTINF:-1 tvg-id=" " tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png" group-title="🎭 Entertainment",Zee TV HD • CAR
 http://bigdonkeyfanz.com:8080/live/AUPPLF5J/SZ1SHNG7/1016516.ts
-#EXTINF:-1 tvg-id="AXN.(HD).sg" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bffc537d-17b1-465d-ab34-d477223ac142/dcnrfjn-4763cb55-6830-4ec4-b6de-81491c0b160f.png" group-title="🎭 Entertainment",AXN • MY
-http://dinka-iptv.live/live/TLapB0qLOT/QaiUGys0iT/272614.ts
 
 # 🎬 MOVIES 
 
