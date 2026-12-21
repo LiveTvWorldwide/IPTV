@@ -60,6 +60,9 @@ https://da86m1sqpm3o0.cloudfront.net/230822/zeecinemaapachd.smil/playlist.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
 #EXTINF:-1 tvg-id="SONY.MAX.sg" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png" group-title="🎬 Movies",Sony Max • MY
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+#EXTINF:-1 tvg-id="STAR.UTSAV.MOVIES.in" tvg-logo=" " group-title="🎬 Movies",Star Utsav Movies • IN
+http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
+
 
 #EXTINF:-1 tvg-id="HBO.(Pacific).us2" tvg-logo="https://www.citypng.com/public/uploads/preview/hd-hbo-white-logo-transparent-background-701751694708059eqwbw0wzhn.png" group-title="🎬 Movies",HBO • US
 http://15.204.246.24:8080/HBOHD/index.m3u8
