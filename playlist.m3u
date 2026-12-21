@@ -76,7 +76,8 @@ http://greeneyegenie.com:80/live/221843157148590/2460738434/316373.ts
 http://rockemu.xyz:80/live/70e6efdf99c6/fb1fd44fed/440287.ts
 #EXTINF:-1 tvg-id="SONY.MAX.HD.uk" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png" group-title="🎬 Movies",Sony Max • UK
 http://rockemu.xyz:80/live/70e6efdf99c6/fb1fd44fed/717731.ts
-
+#EXTINF:-1 tvg-id="B4U.Movies.uk" tvg-logo="https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png" group-title="🎬 Movies",B4U Movies • UK
+http://x360x.nexovix.org:80/live/7317068467/2168605368/462957.ts
 
 # 🎵 MUSIC 
 
