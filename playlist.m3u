@@ -38,7 +38,6 @@ http://38.96.178.205/STARPLUS/index.m3u8
 http://38.96.178.205/SONYHD/index.m3u8
 
 #EXTINF:-1 tvg-id="SONY.SAB.uk" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB.png" group-title="🎭 Entertainment",Sony Sab • UK
-http://foxbleu.org:8789/live/josealbino/21321/215762.ts
 http://195.128.27.253:2095/live/m50YsT1y/ec3Yf5d/1447651.ts
 #EXTINF:-1 tvg-id="SONY.TV.HD.uk" tvg-logo="https://dtil.tmsimg.com/assets/s157589_ld_h15_aa.png"  group-title="🎭 Entertainment",Sony TV • UK
 http://etvserv.xyz:55337/live/4UPDjM59knnp/nbLpceRHbGTB/50285.ts
