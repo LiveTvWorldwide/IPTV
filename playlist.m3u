@@ -88,6 +88,8 @@ http://x360x.nexovix.org:80/live/7317068467/2168605368/462957.ts
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="MTV.in" tvg-logo="https://cdn.freebiesupply.com/images/large/2x/mtv-logo-black-and-white.png"  group-title="🎵 Music",MTV • IN
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Music.India.in" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikIizZ027JOpk7bXszC9TllLpOS5zbHTV95IULMkRz3f17VNo4bi3hTG-UzyoDOkyhKXSXI4OpL8SknWJXoYPqCAilOtA6hZHjDabVJKLC-tD7AX0WnC5B5r-ng5rLHSAHEA7pmgx3P_aKw7TOHhIPvunZ-ptvzp829lnueTHgbSV1JMbCDu5IWE4NE_k/s400/1000080627.png"  group-title="🎵 Music",Music India • IN
+https://d1iwj24qiokrul.cloudfront.net/live/media/Music_India/dash_fta/Music_India.mpd?
 #EXTINF:-1 tvg-id="9XM.in" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/9XMHindiMusicTelevisionChannelLogo.jpg" group-title="🎵 Music",9XM • IN
 https://d2o8pibksxtln6.cloudfront.net/live/media/9XM/dash_fta/9XM.mpd
 #EXTINF:-1 tvg-id="Ramdhenu.in" tvg-logo="https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png" group-title="🎵 Music",Ramdhenu •IN
@@ -97,8 +99,9 @@ https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/mpegts
 http://bigdonkeyfanz.com:8080/live/AUPPLF5J/SZ1SHNG7/164275.ts
 #EXTINF:-1 tvg-id="ATN.B4U.Music.ca" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png"  group-title="🎵 Music",B4U Music • US 
 http://rockemu.xyz:80/live/70e6efdf99c6/fb1fd44fed/2163279.ts
-#EXTINF:-1 tvg-id=" " tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025L26R.png"  group-title="🎵 Music",Zing • UK
+#EXTINF:-1 tvg-id="ZING.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025L26R.png"  group-title="🎵 Music",Zing • UK
 http://x360x.nexovix.org:80/live/7317068467/2168605368/462983.ts
+
 # 📰 NEWS
 
 #EXTINF:-1 tvg-id="AAJ.TAK.in" tvg-logo="https://akm-img-a-in.tosshub.com/aajtak/resource/img/bemisaal-20-saal/at-hd-126x55.png" group-title="📰 News",Aaj Tak HD • IN
@@ -138,6 +141,7 @@ https://prideeast.thelegitpro.in/newslive/newslive/index.fmp4.m3u8
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="ATN.Sony.YAY.ca" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png" group-title="🧸 Kids",Sony Yay • US
 http://dsmqbfez.pardns.com/live/6CTB9BKG/4Q7Y9DFW/1084806.ts
+
 #EXTINF:-1 tvg-id=" " tvg-logo=" " group-title="🧸 Kids",Minimax • PK
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 #EXTINF:-1 tvg-id="ZooMoo.us2" tvg-logo="https://images.squarespace-cdn.com/content/v1/5c4104e7af209609ea6f281b/b440d39b-935e-4b40-9b6d-edc3d94f11b9/Primary+Logo.png" group-title="🧸 Kids",ZOOMOO • US
