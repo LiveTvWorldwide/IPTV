@@ -139,6 +139,9 @@ http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 http://dsmqbfez.pardns.com/live/6CTB9BKG/4Q7Y9DFW/1084806.ts
 #EXTINF:-1 tvg-id=" " tvg-logo=" " group-title="🧸 Kids",Minimax • PK
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
+#EXTINF:-1 tvg-id="ZooMoo.us2" tvg-logo="https://images.squarespace-cdn.com/content/v1/5c4104e7af209609ea6f281b/b440d39b-935e-4b40-9b6d-edc3d94f11b9/Primary+Logo.png" group-title="🧸 Kids",ZOOMOO • US
+https://mumbai-edge.smartplaytv.in/Zoomoo/index.m3u8
+
 
 # 📚 KNOWLEDGE
 
