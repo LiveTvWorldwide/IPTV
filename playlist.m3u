@@ -139,15 +139,15 @@ https://prideeast.thelegitpro.in/newslive/newslive/index.fmp4.m3u8
 
 # 🧸 KIDS
 
-#EXTINF:-1 tvg-id="Boomerang.us2" tvg-logo="https://assets.digicorus.corusdigitaldev.com/wp-content/uploads/sites/36/2025/03/27192107/Boomerang-logo-2.png" group-title="🧸 Kids",Boomerang • US
-http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
-#EXTINF:-1 tvg-id="ATN.Sony.YAY.ca" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png" group-title="🧸 Kids",Sony Yay • US
-http://dsmqbfez.pardns.com/live/6CTB9BKG/4Q7Y9DFW/1084806.ts
-
 #EXTINF:-1 tvg-id=" " tvg-logo=" " group-title="🧸 Kids",Minimax • PK
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 #EXTINF:-1 tvg-id="ZooMoo.us2" tvg-logo="https://images.squarespace-cdn.com/content/v1/5c4104e7af209609ea6f281b/b440d39b-935e-4b40-9b6d-edc3d94f11b9/Primary+Logo.png" group-title="🧸 Kids",ZOOMOO • US
 https://mumbai-edge.smartplaytv.in/Zoomoo/index.m3u8
+
+#EXTINF:-1 tvg-id="Boomerang.us2" tvg-logo="https://assets.digicorus.corusdigitaldev.com/wp-content/uploads/sites/36/2025/03/27192107/Boomerang-logo-2.png" group-title="🧸 Kids",Boomerang • US
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="ATN.Sony.YAY.ca" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png" group-title="🧸 Kids",Sony Yay • US
+http://dsmqbfez.pardns.com/live/6CTB9BKG/4Q7Y9DFW/1084806.ts
 
 
 # 📚 KNOWLEDGE
@@ -175,10 +175,6 @@ http://rockemu.xyz:80/live/70e6efdf99c6/fb1fd44fed/824109.ts
 
 #EXTINF:-1 tvg-id="DD.Sports.in" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png" group-title="⚽ Sports",DD Sports • IN
 https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
-#EXTINF:-1 tvg-id=" " tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguCBtZLPBNEk4GwKzDtlXnJUYtvdcoSxOuoGkgjCWdwe4WDjtE8Pc2O2VM177IcAH4Ma21tPXSiW4cwB5BY53UsxfwP7CW4AIZaF4xjRMKfuPcjCWbuUAot19rCuC6DrAUCe2L6Rg3nl_q7g5BgocN6-XNVw6df2EC_Bt0gLGd9FTIIh_AkOusTXGHEQQ/s512/1000056908.jpg" group-title="⚽ Sports",PK Sports • PK
-https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
-#EXTINF:-1 tvg-id="Sony.Ten.3.Hindi.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png" group-title="⚽ Sports",Sony Ten Sports 3 • IN
-https://r2.amml.in/sony-ten-3-hd/live.m3u8
 
 #EXTINF:-1 tvg-id="STAR.SPORTS.1.HD.HINDI.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/HOTSTARLIVETV/LIVECHANNEL/66e876ad1838555841d57fca/images/LANDSCAPE_169/LANDSCAPE_169_lSLD1156N_STAR-SPORTS-1-HD-HINDI.png" group-title="⚽ Sports",Star Sports 1 HD • IN
 http://bigdonkeyfanz.com:8080/live/AUPPLF5J/SZ1SHNG7/1481181.ts
@@ -192,8 +188,6 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/in
 https://amg00416-amg00416c10-samsung-in-4883.playouts.now.amagi.tv/playlist/amg00416-travelxp-foodxp-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="Travelxp.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Txphd_logo_2015.png" group-title="🏡 Lifestyle",TravelXP HD • UK
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="Travel.XP.HD.in" tvg-logo=" " group-title="🏡 Lifestyle",TravelXP 4K HD • US
-https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
 #EXTINF:-1 tvg-id="NDTV.GoodTimes.ca" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBlUGI-bsG_uJyfMGfSyEwo6vf6EfEfN1NuqWXrmM4kE2N11rXzVgJRPi9VcfyQ3VAOdwCbBGWBJe62RNfqMPW1W7BF_UfwgKMaa2EBia3vrnJNs-c6E5e4lrMKI2loe06fWHYvFbTmiH_3Ad03XaYpuw8XzFrCGOvI9-zE-w7zAbkXWQZTzLn9WQcWDg/s1196/59284.jpg" group-title="🏡 Lifestyle",NDTV Goodtimes • IN
 https://d2gvyg6lvauoko.cloudfront.net/230226/ndtvgoodtimes/chunks.m3u8 
 #EXTINF:-1 tvg-id="HUM.Masala.uk" tvg-logo="https://humenglish341f88e60e.blob.core.windows.net/humenglish/masala_tv/uploads/2019/12/masala-logo.png" group-title="🏡 Lifestyle",HUM Masala • UK
@@ -212,24 +206,13 @@ https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8
 
 # 🔞 ADULT 
 
-#EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult",Gay • CA
-http://206.212.242.25:80/live/hhXjW5P/34695701563/20751.ts
-#EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult",Men • CA
-http://89.187.179.148:826/live/1368/gXwiagaXda/111342.ts
-#EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult",BOY • CA
-https://soursignal.com/1012180777/IUI2LzkHvx/400392339
-#EXTINF:-1 tvg-id="DorcelTV.lu" tvg-logo="https://ga.dorcel.com/resources/d-header-logo-dorceltv-strait/1638277978.png" group-title="🔞 Adult",DorcelTV • LU
-http://77.46.130.252:99/dorcel
+
 #EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult",Banana HD • CH
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
-#EXTINF:-1 tvg-id=" " tvg-logo=" " group-title="🔞 Adult",BarelyLegal • EU
-http://185.23.80.23:8080/BarelyLegal/index.m3u8
 #EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult",PassionXXX • US
 http://151.237.83.99:5500/PassionXXX
-#EXTINF:-1 tvg-id="Penthouse.TV.Canada.Premium.ca2" tvg-logo="https://cdnthumbs77.penthouse.com/images/penthouse-gold-logo-thin.png"  group-title="🔞 Adult",Penthouse Gold • CA
-http://315e5a5d.ottrast.com/iptv/CWL2N4KECYYAXS/5011/index.m3u8
-#EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult",PornPoss • US
-http://103.100.169.52/jCp4YyMfXc/nowo2O4ogJ/1451483
+#EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult",BarelyLegal • US
+http://185.23.80.23:8080/BarelyLegal/index.m3u8
 #EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult", LegalPorn • US
 http://ott.server-iptv.live/716/manifest.m3u8?token=S76379DB41
 #EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="🔞 Adult", Herstel HD • US
