@@ -54,7 +54,7 @@ http://bigdonkeyfanz.com:8080/live/AUPPLF5J/SZ1SHNG7/1016516.ts
 
 # 🎬 MOVIES 
 
-#EXTINF:-1 tvg-id="Zee.Cinema.ME.in" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/1920px-Zee_Cinema_2025.svg.png"  group-title="🎬 Movies",Zee Cinema • ME
+#EXTINF:-1 tvg-id="Zee.Cinema.ae" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/1920px-Zee_Cinema_2025.svg.png"  group-title="🎬 Movies",Zee Cinema • ME
 https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Cinema/dash/drm/index.mpd
 #EXTINF:-1 tvg-id="Zee.Cinema.my" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png"  group-title="🎬 Movies",Zee Cinema HD • MY
 https://da86m1sqpm3o0.cloudfront.net/230822/zeecinemaapachd.smil/playlist.m3u8
