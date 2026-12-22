@@ -152,7 +152,7 @@ https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg0
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 tvg-id="EPIC.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032DV5H.png"  group-title="📚 Knowledge",EPIC TV • IN
 https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.afsdk_params=AFSDK_VALUE&ads.app_domain=APP_DOMAIN&ads.app_name=APP_NAME&ads.cdn=cf&ads.device_did=PSID&ads.device_dnt=TARGETOPT&ads.service_id=IN17000109O&ads.ssai_vendor=SSSLIVE&pb_type=pb-68r9vf9490xt2_cloudfront
-#EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="📚 Knowledge",Nat Geo • AR
+#EXTINF:-1 tvg-id=" " tvg-logo="https://i.natgeofe.com/n/4da26b5c-18ee-413f-96dd-4cf3fb4a68a0/2fl-white.png"  group-title="📚 Knowledge",Nat Geo • AR
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 #EXTINF:-1 tvg-id=" " tvg-logo=" "  group-title="📚 Knowledge",Nat Geo Wild • AR
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
