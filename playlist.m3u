@@ -6,6 +6,8 @@
 https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
 #EXTINF:-1 tvg-id="DANGAL.in" tvg-logo="https://dtil.tmsimg.com/assets/s142771_ld_h9_aa.png" group-title="🎭 Entertainment",Dangal • IN
 https://fta.ektv.in/live/17/master.m3u8
+#EXTINF:-1 tvg-id="Sun.Neo.in" tvg-logo="https://sund-images.sunnxt.com/194389/1000x1000_SunNeoHD_194389_6a797730-94d9-4f0e-96bb-10013d126b95.png" group-title="🎭 Entertainment",SUN NEO HD • IN
+https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Neo_HD/hls_fta/Sun_Neo_HD.m3u8
 #EXTINF:-1 tvg-id="DD.North.east.in" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/07/DD_Assam_logo.jpeg"  group-title="🎭 Entertainment",DD Assam • IN
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
 #EXTINF:-1 tvg-id="Utsav.Plus.HD.uk" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/tv/480/270/languages/star-new1-plus.jpg" group-title="🎭 Entertainment",Star Plus • UK
